@@ -1,0 +1,22 @@
+# Python environments
+venv/
+env/
+.venv/
+langchain_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# ChromaDB database
+vectorstore/
+
+# Secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
